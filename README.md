@@ -5,7 +5,7 @@ This repository presents the evaluation and data collection of multiple energy h
 REMARK: All measurements without voltage regulator (sometimes available in the PMU).
 
 | Scenario | Inputs | Harvester | Crucial component(s) | Tuning [MHz] | Link | PMU type | Charger (PMU) |
-|-|-|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|-|
 | 1 | RF | 2AAEM30940C031 rectifier (low) | SMS7630005LF | 915 | [SMS7630005LF_915](https://github.com/AMBIENT-6G/dataset-harvesters/tree/main/SMS7630005LF_915) | | No |
 | 2 | RF | 2AAEM30940C031 rectifier (high) | SMS7621005LF | 915 | [SMS7621005LF_915](https://github.com/AMBIENT-6G/dataset-harvesters/tree/main/SMS7621005LF_915) | | No |
 | 3 | RF | 2AAEM30940C041 rectifier (low) | SMS7630005LF | 2450 | [SMS7630005LF_2450](https://github.com/AMBIENT-6G/dataset-harvesters/tree/main/SMS7630005LF_2450) | | No |
