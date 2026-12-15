@@ -24,6 +24,7 @@ REMARK: All measurements without voltage regulator (sometimes available in the P
 | 16 | RF + light | 2AAEM30940C031 (high) | SMS7621005LF | 915 | | AEM13924 | Yes |
 | 17 | RF + light | 2AAEM30940C041 (low) | SMS7630005LF | 2450 | | AEM13924 | Yes |
 | 18 | RF + light | 2AAEM30940C041 (high) | SMS7621005LF | 2450 | | AEM13924 | Yes |
+| 11 | RF | Custom | MA4E2200B1 | 915 | | AEM13924 | Yes |
 
 ## Static Webtool (GitHub Pages)
 
